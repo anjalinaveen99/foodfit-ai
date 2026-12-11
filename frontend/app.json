@@ -1,0 +1,29 @@
+
+{
+  "expo": {
+    "name": "FoodFit AI",
+    "slug": "foodfit-ai",
+    "scheme": "foodfitai",
+    "version": "0.1.0",
+    "orientation": "portrait",
+
+    "web": {
+      "bundler": "metro"
+    },
+
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow FoodFit AI to use your camera to scan packaged-food barcodes.",
+          "barcodeScannerEnabled": true
+        }
+      ]
+    ],
+
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

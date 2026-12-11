@@ -1,0 +1,669 @@
+
+[
+  {
+    "id": "ALLERGEN-SOY-001",
+    "category": "food_allergy",
+    "profile_value": "soy",
+    "product_terms": [
+      "soy", "soya", "soybean", "soybeans",
+      "soy protein", "soy flour", "soy lecithin",
+      "tofu", "edamame", "tempeh", "miso",
+      "soy sauce", "soy milk"
+    ],
+    "assessment": "Potential concern",
+    "display_title": "Soy allergy warning",
+    "explanation": "A possible soy ingredient was detected.",
+    "recommendation": "Choose another product if your allergen is confirmed.",
+    "source_title": "FDA - Food Allergies",
+    "source_url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+    "status": "draft",
+    "version": "3.0"
+  },
+  {
+    "id": "ALLERGEN-MILK-001",
+    "category": "food_allergy",
+    "profile_value": "milk",
+    "product_terms": [
+      "milk", "milk powder", "milk solids",
+      "skimmed milk powder", "nonfat dry milk",
+      "whey", "whey protein", "casein",
+      "caseinate", "caseinates",
+      "sodium caseinate", "calcium caseinate",
+      "buttermilk", "butter", "cheese",
+      "cream", "yogurt", "yoghurt", "ghee",
+      "lactalbumin", "lactoglobulin"
+    ],
+    "assessment": "Potential concern",
+    "display_title": "Milk allergy warning",
+    "explanation": "A possible milk-derived ingredient was detected.",
+    "recommendation": "Choose another product if milk is confirmed on the package.",
+    "source_title": "FDA - Food Allergies",
+    "source_url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+    "status": "draft",
+    "version": "3.0"
+  },
+  {
+    "id": "ALLERGEN-PEANUT-001",
+    "category": "food_allergy",
+    "profile_value": "peanut",
+    "product_terms": [
+      "peanut", "peanuts", "groundnut",
+      "groundnuts", "peanut butter",
+      "peanut flour", "peanut protein",
+      "arachis", "arachis oil"
+    ],
+    "assessment": "Potential concern",
+    "display_title": "Peanut allergy warning",
+    "explanation": "A peanut-related ingredient was detected.",
+    "recommendation": "Choose another product if your peanut allergen is confirmed.",
+    "source_title": "FDA - Food Allergies",
+    "source_url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+    "status": "draft",
+    "version": "3.0"
+  },
+  {
+    "id": "ALLERGEN-TREENUT-001",
+    "category": "food_allergy",
+    "profile_value": "tree nuts",
+    "product_terms": [
+      "tree nut", "tree nuts",
+      "almond", "almonds", "cashew", "cashews",
+      "walnut", "walnuts", "hazelnut", "hazelnuts",
+      "pecan", "pecans", "pistachio", "pistachios",
+      "macadamia", "macadamias",
+      "brazil nut", "brazil nuts",
+      "pine nut", "pine nuts",
+      "filbert", "filberts"
+    ],
+    "assessment": "Potential concern",
+    "display_title": "Tree nut allergy warning",
+    "explanation": "A tree nut ingredient was detected.",
+    "recommendation": "Check the specific nut and avoid your confirmed allergens.",
+    "source_title": "FDA - Food Allergies",
+    "source_url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+    "status": "draft",
+    "version": "2.0"
+  },
+  {
+    "id": "ALLERGEN-EGG-001",
+    "category": "food_allergy",
+    "profile_value": "egg",
+    "product_terms": [
+      "egg", "eggs", "egg white", "egg whites",
+      "egg yolk", "egg yolks", "egg powder",
+      "ovalbumin", "albumen", "mayonnaise",
+      "egg protein", "dried egg"
+    ],
+    "assessment": "Potential concern",
+    "display_title": "Egg allergy warning",
+    "explanation": "A possible egg-derived ingredient was detected.",
+    "recommendation": "Choose another product if egg is confirmed.",
+    "source_title": "FDA - Food Allergies",
+    "source_url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+    "status": "draft",
+    "version": "2.0"
+  },
+  {
+    "id": "ALLERGEN-WHEAT-001",
+    "category": "food_allergy",
+    "profile_value": "wheat",
+    "product_terms": [
+      "wheat", "wheat flour", "wheat protein",
+      "wheat starch", "whole wheat",
+      "durum", "semolina", "spelt",
+      "bulgur", "farro", "seitan",
+      "einkorn", "emmer", "wheat bran",
+      "wheat germ"
+    ],
+    "assessment": "Potential concern",
+    "display_title": "Wheat allergy warning",
+    "explanation": "A possible wheat-derived ingredient was detected.",
+    "recommendation": "Choose another product if your wheat allergen is confirmed.",
+    "source_title": "FDA - Food Allergies",
+    "source_url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+    "status": "draft",
+    "version": "2.0"
+  },
+  {
+    "id": "ALLERGEN-FISH-001",
+    "category": "food_allergy",
+    "profile_value": "fish",
+    "product_terms": [
+      "fish", "salmon", "tuna", "cod",
+      "anchovy", "anchovies", "sardine",
+      "sardines", "mackerel", "tilapia",
+      "trout", "haddock", "pollock",
+      "halibut", "flounder", "fish sauce",
+      "fish protein", "fish gelatin",
+      "bonito", "herring"
+    ],
+    "assessment": "Potential concern",
+    "display_title": "Fish allergy warning",
+    "explanation": "A possible fish-derived ingredient was detected.",
+    "recommendation": "Check the fish species and avoid your confirmed allergens.",
+    "source_title": "FDA - Food Allergies",
+    "source_url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+    "status": "draft",
+    "version": "2.0"
+  },
+  {
+    "id": "ALLERGEN-SHELLFISH-001",
+    "category": "food_allergy",
+    "profile_value": "shellfish",
+    "product_terms": [
+      "shellfish", "crustacean", "crustaceans",
+      "shrimp", "shrimps", "prawn", "prawns",
+      "crab", "crabs", "lobster", "lobsters",
+      "crayfish", "crawfish", "krill",
+      "clam", "clams", "oyster", "oysters",
+      "mussel", "mussels", "scallop", "scallops",
+      "squid", "octopus", "abalone",
+      "mollusk", "mollusks",
+      "mollusc", "molluscs"
+    ],
+    "assessment": "Potential concern",
+    "display_title": "Shellfish allergy warning",
+    "explanation": "A possible shellfish ingredient was detected.",
+    "recommendation": "Check the species and avoid your confirmed allergens.",
+    "source_title": "FDA - Food Allergies",
+    "source_url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+    "status": "draft",
+    "version": "2.0"
+  },
+  {
+    "id": "ALLERGEN-SESAME-001",
+    "category": "food_allergy",
+    "profile_value": "sesame",
+    "product_terms": [
+      "sesame", "sesame seed", "sesame seeds",
+      "sesame flour", "sesame paste",
+      "sesame oil", "tahini", "tahina",
+      "benne", "gingelly", "sesamum indicum"
+    ],
+    "assessment": "Potential concern",
+    "display_title": "Sesame allergy warning",
+    "explanation": "A possible sesame-derived ingredient was detected.",
+    "recommendation": "Choose another product if sesame is confirmed.",
+    "source_title": "FDA - Food Allergies",
+    "source_url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+    "status": "draft",
+    "version": "2.0"
+  },
+  {
+    "id": "GLUTEN-WHEAT-001",
+    "category": "celiac",
+    "profile_value": "celiac disease",
+    "product_terms": [
+      "wheat", "barley", "rye", "triticale",
+      "durum", "semolina", "spelt", "bulgur",
+      "farro", "seitan", "barley malt",
+      "malt extract", "malt syrup",
+      "wheat gluten", "einkorn", "emmer"
+    ],
+    "assessment": "Potential concern",
+    "display_title": "Possible gluten conflict",
+    "explanation": "A possible gluten-containing ingredient was detected.",
+    "recommendation": "Check gluten-free labeling and choose another product if gluten is confirmed.",
+    "source_title": "FDA - Gluten and Food Labeling",
+    "source_url": "https://www.fda.gov/food/nutrition-education-resources-materials/gluten-and-food-labeling",
+    "status": "draft",
+    "version": "3.0"
+  },
+  {
+    "id": "CONDITION-LACTOSE-001",
+    "category": "health_condition",
+    "profile_value": "lactose intolerance",
+    "evaluation_type": "ingredient_caution",
+    "product_terms": [
+      "lactose", "milk", "milk powder",
+      "skimmed milk powder", "dry milk",
+      "nonfat dry milk", "milk solids",
+      "whey", "whey powder", "curds",
+      "buttermilk", "condensed milk",
+      "evaporated milk", "milk by-products"
+    ],
+    "positive_labels": [
+      "en:lactose-free"
+    ],
+    "assessment": "Consume with caution",
+    "display_title": "Be careful! This product may contain lactose.",
+    "explanation": "A possible lactose-containing ingredient was detected. The amount of lactose and your individual tolerance determine whether it may cause symptoms.",
+    "recommendation": "Consider a lactose-free alternative or follow your personal lactose tolerance.",
+    "source_title": "NIDDK - Eating, Diet and Nutrition for Lactose Intolerance",
+    "source_url": "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/eating-diet-nutrition",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "CONDITION-DIABETES-001",
+    "category": "health_condition",
+    "profile_value": "diabetes",
+    "evaluation_type": "personal_nutrient_limits",
+    "product_terms": [],
+    "nutrients": [
+      "carbohydrates", "sugars"
+    ],
+    "assessment": "Insufficient information",
+    "display_title": "Check your carbohydrate and sugar goals",
+    "explanation": "Carbohydrate content and portion size are relevant to your diabetes management plan.",
+    "recommendation": "Compare the nutrition values with your personal dietary targets.",
+    "source_title": "NIDDK - Diet and Nutrition",
+    "source_url": "https://www.niddk.nih.gov/health-information/diet-nutrition",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "CONDITION-PREDIABETES-001",
+    "category": "health_condition",
+    "profile_value": "prediabetes",
+    "evaluation_type": "personal_nutrient_limits",
+    "product_terms": [],
+    "nutrients": [
+      "carbohydrates", "sugars"
+    ],
+    "assessment": "Insufficient information",
+    "display_title": "Check your carbohydrate and sugar goals",
+    "explanation": "Review carbohydrate content and serving size as part of your personal nutrition plan.",
+    "recommendation": "Compare this product with your saved nutrition limits.",
+    "source_title": "NIDDK - Diet and Nutrition",
+    "source_url": "https://www.niddk.nih.gov/health-information/diet-nutrition",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "CONDITION-HYPERTENSION-001",
+    "category": "health_condition",
+    "profile_value": "high blood pressure",
+    "evaluation_type": "personal_nutrient_limits",
+    "product_terms": [],
+    "nutrients": [
+      "sodium"
+    ],
+    "assessment": "Insufficient information",
+    "display_title": "Check your sodium limit",
+    "explanation": "Sodium intake is relevant to blood pressure management.",
+    "recommendation": "Compare the sodium amount with your personal limit.",
+    "source_title": "FDA - Nutrition Facts Label",
+    "source_url": "https://www.fda.gov/food/nutrition-facts-label",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "CONDITION-CHOLESTEROL-001",
+    "category": "health_condition",
+    "profile_value": "high cholesterol",
+    "evaluation_type": "personal_nutrient_limits",
+    "product_terms": [],
+    "nutrients": [
+      "saturated-fat", "trans-fat"
+    ],
+    "assessment": "Insufficient information",
+    "display_title": "Check the saturated and trans fat content",
+    "explanation": "Saturated fat and trans fat are relevant to cholesterol management.",
+    "recommendation": "Compare these values with your personal dietary goals.",
+    "source_title": "FDA - Nutrition Facts Label",
+    "source_url": "https://www.fda.gov/food/nutrition-facts-label",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "CONDITION-HYPOTHYROID-001",
+    "category": "health_condition",
+    "profile_value": "hypothyroidism",
+    "evaluation_type": "individual_guidance",
+    "product_terms": [],
+    "assessment": "Insufficient information",
+    "display_title": "Your thyroid dietary plan matters",
+    "explanation": "Hypothyroidism alone does not establish a universal list of prohibited foods.",
+    "recommendation": "Add specific food restrictions recommended by your healthcare provider.",
+    "source_title": "NIH - Iodine",
+    "source_url": "https://ods.od.nih.gov/factsheets/iodine-HealthProfessional/",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "CONDITION-HYPERTHYROID-001",
+    "category": "health_condition",
+    "profile_value": "hyperthyroidism",
+    "evaluation_type": "ingredient_caution",
+    "product_terms": [
+      "kelp", "dulse", "kombu",
+      "seaweed", "iodine supplement"
+    ],
+    "assessment": "Consume with caution",
+    "display_title": "Possible high-iodine ingredient",
+    "explanation": "An ingredient that may contain substantial iodine was detected. Excess iodine can be a concern for some people with hyperthyroidism.",
+    "recommendation": "Follow your individual thyroid dietary restrictions.",
+    "source_title": "NIDDK - Hyperthyroidism",
+    "source_url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hyperthyroidism",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "CONDITION-OBESITY-001",
+    "category": "health_condition",
+    "profile_value": "obesity",
+    "evaluation_type": "personal_nutrient_limits",
+    "product_terms": [],
+    "nutrients": [
+      "energy-kcal"
+    ],
+    "assessment": "Insufficient information",
+    "display_title": "Check your personal nutrition goals",
+    "explanation": "Calories and portion size can be compared with your individual nutrition goals.",
+    "recommendation": "Choose portions that match your personal dietary plan.",
+    "source_title": "NIDDK - Diet and Nutrition",
+    "source_url": "https://www.niddk.nih.gov/health-information/diet-nutrition",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "CONDITION-KIDNEY-001",
+    "category": "health_condition",
+    "profile_value": "kidney disease",
+    "evaluation_type": "personal_nutrient_limits",
+    "product_terms": [],
+    "nutrients": [
+      "sodium", "potassium",
+      "phosphorus", "proteins"
+    ],
+    "assessment": "Insufficient information",
+    "display_title": "Check your kidney-specific dietary limits",
+    "explanation": "Kidney-related dietary requirements vary with disease stage, treatment and individual laboratory results.",
+    "recommendation": "Use nutrient limits provided by your healthcare team.",
+    "source_title": "NIDDK - Diet and Nutrition",
+    "source_url": "https://www.niddk.nih.gov/health-information/diet-nutrition",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "CONDITION-HEART-001",
+    "category": "health_condition",
+    "profile_value": "heart disease",
+    "evaluation_type": "personal_nutrient_limits",
+    "product_terms": [],
+    "nutrients": [
+      "sodium", "saturated-fat", "trans-fat"
+    ],
+    "assessment": "Insufficient information",
+    "display_title": "Check your heart-health nutrition goals",
+    "explanation": "Sodium and certain dietary fats may be relevant to your heart-health plan.",
+    "recommendation": "Compare these nutrients with your personal dietary limits.",
+    "source_title": "FDA - Nutrition Facts Label",
+    "source_url": "https://www.fda.gov/food/nutrition-facts-label",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "CONDITION-REFLUX-001",
+    "category": "health_condition",
+    "profile_value": "acid reflux",
+    "evaluation_type": "ingredient_caution",
+    "product_terms": [
+      "peppermint", "spearmint",
+      "chocolate", "cocoa",
+      "coffee", "caffeine",
+      "chili", "chilli",
+      "tomato", "orange juice",
+      "lemon juice"
+    ],
+    "assessment": "Consume with caution",
+    "display_title": "This product may trigger acid reflux",
+    "explanation": "An ingredient associated with reflux symptoms in some people was detected.",
+    "recommendation": "Choose another product if this ingredient is a known personal trigger.",
+    "source_title": "NIDDK - Eating, Diet and Nutrition for GER and GERD",
+    "source_url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/eating-diet-nutrition",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "CONDITION-IBS-001",
+    "category": "health_condition",
+    "profile_value": "irritable bowel syndrome",
+    "evaluation_type": "ingredient_caution",
+    "product_terms": [
+      "sorbitol", "mannitol", "xylitol",
+      "maltitol", "garlic", "onion",
+      "inulin", "chicory root",
+      "high fructose corn syrup"
+    ],
+    "assessment": "Consume with caution",
+    "display_title": "Possible digestive trigger",
+    "explanation": "An ingredient that may trigger IBS symptoms in some people was detected.",
+    "recommendation": "Compare the ingredient with your known personal triggers and dietary plan.",
+    "source_title": "NIDDK - Eating, Diet and Nutrition for IBS",
+    "source_url": "https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/eating-diet-nutrition",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "DIET-VEGETARIAN-001",
+    "category": "dietary_preference",
+    "profile_value": "vegetarian",
+    "evaluation_type": "dietary_ingredient_screening",
+    "product_terms": [
+      "chicken", "beef", "pork",
+      "bacon", "ham", "lamb", "turkey",
+      "fish", "salmon", "tuna",
+      "anchovy", "anchovies",
+      "shrimp", "crab", "lobster",
+      "gelatin", "gelatine", "lard",
+      "fish sauce", "chicken broth",
+      "beef broth", "meat extract"
+    ],
+    "positive_labels": [
+      "en:vegetarian", "en:vegan"
+    ],
+    "negative_labels": [
+      "en:non-vegetarian"
+    ],
+    "assessment": "Potential concern",
+    "display_title": "Possible vegetarian preference conflict",
+    "explanation": "A possible animal-derived ingredient was detected.",
+    "recommendation": "Compare another product if the ingredient is animal-derived.",
+    "source_title": "Product ingredient and dietary label information",
+    "source_url": "https://world.openfoodfacts.org",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "DIET-VEGAN-001",
+    "category": "dietary_preference",
+    "profile_value": "vegan",
+    "evaluation_type": "dietary_ingredient_screening",
+    "product_terms": [
+      "chicken", "beef", "pork",
+      "bacon", "ham", "lamb", "turkey",
+      "fish", "salmon", "tuna",
+      "anchovy", "anchovies",
+      "shrimp", "crab", "lobster",
+      "gelatin", "gelatine", "lard",
+      "milk", "whey", "casein",
+      "caseinate", "cheese", "butter",
+      "cream", "egg", "eggs", "honey",
+      "yogurt", "yoghurt", "ghee",
+      "beeswax", "shellac", "carmine",
+      "cochineal", "fish sauce"
+    ],
+    "positive_labels": [
+      "en:vegan"
+    ],
+    "negative_labels": [
+      "en:non-vegan"
+    ],
+    "assessment": "Potential concern",
+    "display_title": "Possible vegan preference conflict",
+    "explanation": "A possible animal-derived ingredient was detected.",
+    "recommendation": "Compare a product with confirmed vegan labeling.",
+    "source_title": "Product ingredient and dietary label information",
+    "source_url": "https://world.openfoodfacts.org",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "DIET-GLUTENFREE-001",
+    "category": "dietary_preference",
+    "profile_value": "gluten-free",
+    "evaluation_type": "dietary_ingredient_screening",
+    "product_terms": [
+      "wheat", "barley", "rye",
+      "triticale", "semolina",
+      "spelt", "bulgur", "farro",
+      "seitan", "barley malt",
+      "wheat gluten"
+    ],
+    "positive_labels": [
+      "en:gluten-free"
+    ],
+    "assessment": "Potential concern",
+    "display_title": "Possible gluten conflict",
+    "explanation": "A possible gluten-containing ingredient was detected.",
+    "recommendation": "Check the gluten-free label or compare another product.",
+    "source_title": "FDA - Gluten and Food Labeling",
+    "source_url": "https://www.fda.gov/food/nutrition-education-resources-materials/gluten-and-food-labeling",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "DIET-DAIRYFREE-001",
+    "category": "dietary_preference",
+    "profile_value": "dairy-free",
+    "evaluation_type": "dietary_ingredient_screening",
+    "product_terms": [
+      "milk", "milk powder", "milk solids",
+      "whey", "casein", "caseinate",
+      "buttermilk", "butter", "cheese",
+      "cream", "yogurt", "yoghurt", "ghee"
+    ],
+    "positive_labels": [
+      "en:dairy-free"
+    ],
+    "assessment": "Potential concern",
+    "display_title": "Possible dairy preference conflict",
+    "explanation": "A possible dairy-derived ingredient was detected.",
+    "recommendation": "Compare a dairy-free product.",
+    "source_title": "Product ingredient and dietary label information",
+    "source_url": "https://world.openfoodfacts.org",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "DIET-LOWSUGAR-001",
+    "category": "dietary_preference",
+    "profile_value": "low sugar",
+    "evaluation_type": "personal_nutrient_limits",
+    "product_terms": [],
+    "nutrients": [
+      "sugars"
+    ],
+    "assessment": "Insufficient information",
+    "display_title": "Check your sugar target",
+    "explanation": "The reported sugar content can be compared with your personal maximum.",
+    "recommendation": "Set a personal sugar limit or compare lower-sugar products.",
+    "source_title": "FDA - Nutrition Facts Label",
+    "source_url": "https://www.fda.gov/food/nutrition-facts-label",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "DIET-LOWSODIUM-001",
+    "category": "dietary_preference",
+    "profile_value": "low sodium",
+    "evaluation_type": "personal_nutrient_limits",
+    "product_terms": [],
+    "nutrients": [
+      "sodium"
+    ],
+    "assessment": "Insufficient information",
+    "display_title": "Check your sodium target",
+    "explanation": "The reported sodium content can be compared with your personal maximum.",
+    "recommendation": "Set a personal sodium limit or compare lower-sodium products.",
+    "source_title": "FDA - Nutrition Facts Label",
+    "source_url": "https://www.fda.gov/food/nutrition-facts-label",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "DIET-LOWFAT-001",
+    "category": "dietary_preference",
+    "profile_value": "low fat",
+    "evaluation_type": "personal_nutrient_limits",
+    "product_terms": [],
+    "nutrients": [
+      "fat"
+    ],
+    "assessment": "Insufficient information",
+    "display_title": "Check your fat target",
+    "explanation": "The reported fat content can be compared with your personal maximum.",
+    "recommendation": "Set a personal fat limit or compare products.",
+    "source_title": "FDA - Nutrition Facts Label",
+    "source_url": "https://www.fda.gov/food/nutrition-facts-label",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "DIET-HIGHPROTEIN-001",
+    "category": "dietary_preference",
+    "profile_value": "high protein",
+    "evaluation_type": "personal_nutrient_minimum",
+    "product_terms": [],
+    "nutrients": [
+      "proteins"
+    ],
+    "assessment": "Insufficient information",
+    "display_title": "Check your protein target",
+    "explanation": "The reported protein content can be compared with your personal minimum target.",
+    "recommendation": "Set a protein target or compare products with higher protein content.",
+    "source_title": "FDA - Nutrition Facts Label",
+    "source_url": "https://www.fda.gov/food/nutrition-facts-label",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "DIET-HALAL-001",
+    "category": "dietary_preference",
+    "profile_value": "halal",
+    "evaluation_type": "certification_screening",
+    "product_terms": [
+      "pork", "bacon", "ham",
+      "lard", "pork gelatin",
+      "wine", "beer", "rum",
+      "brandy", "ethanol"
+    ],
+    "positive_labels": [
+      "en:halal"
+    ],
+    "assessment": "Potential concern",
+    "display_title": "Check Halal compatibility",
+    "explanation": "Ingredient screening alone cannot establish Halal certification.",
+    "recommendation": "Check certification and ingredient sources on the package.",
+    "source_title": "Product certification and label information",
+    "source_url": "https://world.openfoodfacts.org",
+    "status": "draft",
+    "version": "1.0"
+  },
+  {
+    "id": "DIET-KOSHER-001",
+    "category": "dietary_preference",
+    "profile_value": "kosher",
+    "evaluation_type": "certification_screening",
+    "product_terms": [
+      "pork", "bacon", "ham",
+      "lard", "shrimp", "crab",
+      "lobster", "clam", "oyster",
+      "mussel", "scallop", "squid",
+      "octopus"
+    ],
+    "positive_labels": [
+      "en:kosher"
+    ],
+    "assessment": "Potential concern",
+    "display_title": "Check Kosher compatibility",
+    "explanation": "Ingredient screening alone cannot establish Kosher certification.",
+    "recommendation": "Check the package for appropriate Kosher certification.",
+    "source_title": "Product certification and label information",
+    "source_url": "https://world.openfoodfacts.org",
+    "status": "draft",
+    "version": "1.0"
+  }
+]

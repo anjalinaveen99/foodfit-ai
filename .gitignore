@@ -1,0 +1,48 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python virtual environments
+.venv*/
+venv/
+env/
+
+# Python cache and testing
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+
+# Local databases and backups
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+
+# Node.js dependencies
+node_modules/
+
+# Expo and build files
+.expo/
+.expo-shared/
+dist/
+build/
+web-build/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp

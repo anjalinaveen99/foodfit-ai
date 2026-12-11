@@ -1,0 +1,30 @@
+
+{
+  "version": "1.0",
+  "source": "Open Food Facts",
+  "products": [
+    {
+      "barcode": "7612100018477",
+      "product_name": "Ovomaltine Crunchy",
+      "brands": "Ovomaltine",
+      "quantity": "360 g",
+      "categories_tags": [
+        "en:chocolate-spreads",
+        "en:sweet-spreads"
+      ],
+      "ingredients_text": "Malt extract from barley and cocoa Ovomaltine 33%, skimmed milk concentrate, concentrated whey, lean cocoa powder, sugar, fructose, mineral salts, rapeseed oil, vitamins, salt, vanillin flavour, sugar, rapeseed oil, fully hydrogenated rapeseed oil, hazelnuts, emulsifiers, calcium phosphate, lean cocoa powder, antioxidants, vanillin flavour.",
+      "allergens": [
+        "gluten",
+        "milk",
+        "nuts"
+      ],
+      "traces": [
+        "nuts"
+      ],
+      "image_url": null,
+      "source_url": "https://world.openfoodfacts.org/product/7612100018477",
+      "data_complete": false,
+      "verified_allergen_safe": false
+    }
+  ]
+}
