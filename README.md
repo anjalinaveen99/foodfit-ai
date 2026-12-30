@@ -22,6 +22,26 @@ FoodFit AI is a cross-platform personalized packaged-food label education and de
 
 The language/AI layer must not invent medical rules. This starter deliberately implements only a small conservative rule set. Expand `backend/app/data/rules.json` only with reviewed authoritative evidence. The current rules demonstrate FDA-backed allergen/gluten matching. Diabetes and hypothyroidism are available as profile fields but no blanket restriction is invented for either condition.
 
+## Screenshots
+
+### Sign-in and guest access
+![FoodFit AI sign-in and guest access](docs/screenshots/10.png)
+
+### Personalized health profile
+![FoodFit AI health conditions and allergy profile](docs/screenshots/1.png)
+
+### Barcode lookup and product details
+![FoodFit AI barcode lookup and product details](docs/screenshots/4.png)
+
+### Assessment and missing-information handling
+![FoodFit AI assessment showing an unavailable allergen detail](docs/screenshots/5.png)
+
+### Product comparisons
+![FoodFit AI alternative products to compare](docs/screenshots/7.png)
+
+### FoodFit Buddy
+![FoodFit Buddy answering a question about product alternatives](docs/screenshots/9.png)
+
 ## Quick start on Windows
 
 ### 1. Backend (zero-setup SQLite)
