@@ -1,4 +1,4 @@
-# FoodFit AI — Working Capstone Starter
+# FoodFit AI — Personalized Food Label Intelligence
 
 FoodFit AI is a cross-platform personalized packaged-food label education and decision-support application.
 
